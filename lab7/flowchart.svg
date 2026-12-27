@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="1110" viewBox="0 0 820 1110">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#35516a"/></marker></defs>
+<rect width="820" height="1110" fill="#fafcff"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#18354b" font-size="17"><rect x="155" y="15" width="350" height="50" rx="25" stroke="#286481" fill="#ccf3e4"/><text x="330" y="46">Начало · ввод карты</text>
+<path d="M330 65V98" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><path d="M330 98l198 52 -198 52 -198 -52Z" stroke="#af7925" fill="#fff1cb"/><text x="330" y="156">Карта корректна?</text>
+<rect x="594" y="125" width="192" height="50" rx="25" stroke="#286481" fill="#ffe6d2"/><text x="690" y="156">Ошибка ввода</text>
+<path d="M528 150H592" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="558" y="141">нет</text>
+<text x="355" y="223">да</text>
+<path d="M330 202V235" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><rect x="155" y="235" width="350" height="50" rx="7" stroke="#286481" fill="#dfedfc"/><text x="330" y="266">Старт S, восток, путь [S], checks = 0</text>
+<path d="M330 285V318" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><path d="M330 318l198 52 -198 52 -198 -52Z" stroke="#af7925" fill="#fff1cb"/><text x="330" y="376">Достигнута цель G?</text>
+<rect x="594" y="345" width="192" height="50" rx="25" stroke="#286481" fill="#ccf3e4"/><text x="690" y="376">found</text>
+<path d="M528 370H592" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="558" y="361">да</text>
+<text x="355" y="443">нет</text>
+<path d="M330 422V458" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><path d="M330 458l198 52 -198 52 -198 -52Z" stroke="#af7925" fill="#fff1cb"/><text x="330" y="516">Состояние уже было?</text>
+<rect x="594" y="485" width="192" height="50" rx="25" stroke="#286481" fill="#ffe6d2"/><text x="690" y="516">cycle</text>
+<path d="M528 510H592" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="558" y="501">да</text>
+<text x="355" y="583">нет</text>
+<path d="M330 562V595" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><rect x="155" y="595" width="350" height="50" rx="7" stroke="#286481" fill="#dfedfc"/><text x="330" y="626">Запомнить строку, столбец и курс</text>
+<path d="M330 645V675" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><rect x="155" y="675" width="350" height="50" rx="7" stroke="#286481" fill="#dfedfc"/><text x="330" y="706">Направо → прямо → налево → назад</text>
+<path d="M330 725V758" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><path d="M330 758l198 52 -198 52 -198 -52Z" stroke="#af7925" fill="#fff1cb"/><text x="330" y="816">Остались направления?</text>
+<rect x="594" y="785" width="192" height="50" rx="25" stroke="#286481" fill="#ffe6d2"/><text x="690" y="816">trapped</text>
+<path d="M528 810H592" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="558" y="801">нет</text>
+<text x="355" y="883">да</text>
+<path d="M330 862V895" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><rect x="155" y="895" width="350" height="50" rx="7" stroke="#286481" fill="#dfedfc"/><text x="330" y="926">Проверить ход, checks + 1</text>
+<path d="M330 945V978" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><path d="M330 978l198 52 -198 52 -198 -52Z" stroke="#af7925" fill="#fff1cb"/><text x="330" y="1036">Клетка свободна?</text>
+<path d="M528 1030H556V852H490L467 826" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="575" y="977">нет</text>
+<path d="M132 1030H68V990" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="102" y="1019">да</text>
+<rect x="14" y="630" width="92" height="360" rx="8" stroke="#286481" fill="#dfedfc"/><text transform="translate(66 810) rotate(-90)">Повернуться, шаг, записать клетку</text><path d="M60 630V303H330V318" stroke="#35516a" fill="none" stroke-width="2" marker-end="url(#a)"/></g></svg>
